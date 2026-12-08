@@ -1,0 +1,13 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/admin",
+      "destination": "/admin.html"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "https://adewah-portfolio.onrender.com/api/:path*"
+    }
+  ]
+}
