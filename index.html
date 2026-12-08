@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080e1a">
+    <meta
+      name="description"
+      content="Adewah is a Software AI Engineer focused on backend systems, Go, and artificial intelligence."
+    >
+    <meta name="api-base-url" content="">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Adewah — Software AI Engineer">
+    <meta
+      property="og:description"
+      content="Building intelligent systems. Engineering the backend."
+    >
+    <title>Adewah — Software AI Engineer | Backend Systems, Go &amp; AI</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="#home" aria-label="Adewah home">ADEWAH<span>.</span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#expertise">Expertise</a>
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="availability" href="#contact">
+          <span class="availability-dot" aria-hidden="true"></span>
+          Open to opportunities
+        </a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow"><span aria-hidden="true">✳</span> SOFTWARE AI ENGINEER</p>
+            <h1 id="hero-title">Building intelligent systems.<br>Engineering the backend.</h1>
+            <p class="hero-intro">
+              I build reliable backend systems and explore how artificial intelligence
+              can solve meaningful problems.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects">
+                Explore my work <span aria-hidden="true">↗</span>
+              </a>
+              <a class="button button-secondary" href="#contact">Get in touch</a>
+            </div>
+            <p class="hero-specialties">Go <span>·</span> Backend systems <span>·</span> Artificial intelligence</p>
+          </div>
+
+          <div class="code-card" aria-label="Code illustration">
+            <div class="code-card-top">
+              <span class="code-dot" aria-hidden="true"></span>
+              <span class="code-dot" aria-hidden="true"></span>
+              <span class="code-dot" aria-hidden="true"></span>
+              <span class="code-filename">systems.go</span>
+            </div>
+            <pre aria-hidden="true"><code><span class="code-purple">package</span> <span class="code-blue">systems</span>
+
+<span class="code-purple">type</span> Engineer <span class="code-purple">struct</span> {
+  Focus <span class="code-blue">[]string</span>
+  Build <span class="code-green">reliable</span>
+}
+
+<span class="code-purple">func</span> (e Engineer) <span class="code-blue">Create</span>() {
+  <span class="code-comment">// thoughtful systems,</span>
+  <span class="code-comment">// built to make a difference.</span>
+}</code></pre>
+            <div class="code-card-note"><span aria-hidden="true">✦</span> Thoughtful by design</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="expertise section-shell" id="expertise" aria-labelledby="expertise-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">WHAT I DO</p>
+              <h2 id="expertise-title">Engineering from the backend out.</h2>
+            </div>
+            <p class="section-summary">
+              Strong foundations, thoughtful systems, and practical intelligence.
+            </p>
+          </div>
+          <div class="expertise-grid">
+            <article class="expertise-card">
+              <span class="card-icon" aria-hidden="true">⌘</span>
+              <h3>Backend Engineering</h3>
+              <p>Reliable services and APIs, designed with clarity and maintainability in mind.</p>
+              <ul class="tag-list" aria-label="Backend engineering focus">
+                <li>Go</li><li>APIs</li><li>System design</li>
+              </ul>
+            </article>
+            <article class="expertise-card">
+              <span class="card-icon" aria-hidden="true">◈</span>
+              <h3>Data &amp; Infrastructure</h3>
+              <p>Structured data and dependable foundations for software that can grow.</p>
+              <ul class="tag-list" aria-label="Data and infrastructure focus">
+                <li>Databases</li><li>Cloud</li><li>Architecture</li>
+              </ul>
+            </article>
+            <article class="expertise-card">
+              <span class="card-icon" aria-hidden="true">✳</span>
+              <h3>AI Engineering</h3>
+              <p>Exploring useful AI capabilities and bringing them into real software systems.</p>
+              <ul class="tag-list" aria-label="AI engineering focus">
+                <li>Artificial intelligence</li><li>Automation</li><li>Integration</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects section-shell" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-heading projects-heading">
+            <div>
+              <p class="eyebrow">SELECTED WORK</p>
+              <h2 id="projects-title">Products built to solve real problems.</h2>
+            </div>
+            <p class="section-summary">A selection of projects I’ve worked on.</p>
+          </div>
+          <div class="project-filters" role="group" aria-label="Filter projects by category">
+            <button class="filter-button is-active" type="button" data-filter="All" aria-pressed="true">All</button>
+            <button class="filter-button" type="button" data-filter="Backend" aria-pressed="false">Backend</button>
+            <button class="filter-button" type="button" data-filter="AI" aria-pressed="false">AI</button>
+            <button class="filter-button" type="button" data-filter="Full-Stack" aria-pressed="false">Full-Stack</button>
+            <button class="filter-button" type="button" data-filter="Open Source" aria-pressed="false">Open Source</button>
+          </div>
+          <p class="project-status" id="project-status" role="status" aria-live="polite">Loading projects…</p>
+          <div class="project-grid" id="project-grid" aria-live="polite" aria-busy="true"></div>
+          <p class="project-empty" id="project-empty" role="status" hidden>No projects in this category yet.</p>
+        </div>
+      </section>
+
+      <section class="about section-shell" id="about" aria-labelledby="about-title">
+        <div class="container about-layout">
+          <div>
+            <p class="eyebrow">A LITTLE ABOUT ME</p>
+            <h2 id="about-title">Curious by nature.<br>Backend by passion.</h2>
+          </div>
+          <div class="about-copy">
+            <p>
+              I’m a Software AI Engineer focused on backend systems, Go, and artificial
+              intelligence. I enjoy turning complex ideas into software that is
+              dependable, useful, and thoughtfully built.
+            </p>
+            <p>
+              My work is grounded in strong engineering fundamentals, with a growing
+              interest in applying AI to practical problems.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section-shell" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-layout">
+          <div>
+            <p class="eyebrow">LET’S CONNECT</p>
+            <h2 id="contact-title">Have a meaningful problem<br>to solve?</h2>
+            <p class="contact-copy">I’m always interested in thoughtful conversations about software, backend systems, and AI.</p>
+            <form class="contact-form" id="contact-form">
+              <div class="form-field">
+                <label for="contact-name">Name</label>
+                <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+              </div>
+              <div class="form-field">
+                <label for="contact-email">Email</label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+              </div>
+              <div class="form-field form-field-message">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="4" maxlength="5000" required></textarea>
+              </div>
+              <button class="button button-primary" id="contact-submit" type="submit">Send message <span aria-hidden="true">↗</span></button>
+              <p class="form-status" id="contact-form-status" role="status" aria-live="polite"></p>
+            </form>
+            <a class="button button-primary" href="https://github.com/Adewah245" target="_blank" rel="noopener noreferrer">
+              Find me on GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="contact-aside">
+            <span class="contact-orbit" aria-hidden="true">✳</span>
+            <p>Good work starts with a good conversation.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="wordmark" href="#home" aria-label="Adewah home">ADEWAH<span>.</span></a>
+        <p>Building intelligent systems. Engineering the backend.</p>
+        <a href="https://github.com/Adewah245" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        <button class="privacy-settings" id="privacy-settings" type="button">Privacy settings</button>
+        <small>© <span id="current-year"></span> Adewah</small>
+      </div>
+    </footer>
+
+    <aside class="analytics-consent" id="analytics-consent" aria-labelledby="analytics-consent-title" hidden>
+      <div>
+        <h2 id="analytics-consent-title">Optional anonymous analytics</h2>
+        <p>
+          If you agree, this site records page and project-card views, referral host,
+          and broad device/browser categories using a random first-party identifier.
+          It does not use browser fingerprinting or store your IP address. You can
+          change your choice in Privacy settings.
+        </p>
+      </div>
+      <div class="analytics-consent-actions">
+        <button class="button button-secondary" id="analytics-decline" type="button">Decline</button>
+        <button class="button button-primary" id="analytics-accept" type="button">Accept analytics</button>
+      </div>
+      <p class="analytics-consent-status" id="analytics-consent-status" role="status" aria-live="polite"></p>
+    </aside>
+  </body>
+</html>
